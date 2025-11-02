@@ -9,18 +9,29 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@meinefinsternis/react-horizontal-date-picker": "^1.0.1",
+    "@mui/material": "^7.3.4",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "flutter": "^0.0.5",
+    "next": "16.0.0",
+    "postcss": "^8.5.6",
+    "razorpay": "^2.9.6",
     "react": "19.2.0",
+    "react-bootstrap": "^2.10.10",
     "react-dom": "19.2.0",
-    "next": "16.0.0"
+    "react-razorpay": "^3.0.1"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@tailwindcss/postcss": "^4.1.15",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
     "eslint": "^9",
-    "eslint-config-next": "16.0.0"
+    "eslint-config-next": "16.0.0",
+    "tailwindcss": "^4.1.15",
+    "typescript": "^5"
   }
 }
